@@ -1,0 +1,71 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Nassim",
+  "slug": "nassim",
+  "repo": "professor-ori-nassim",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 17,
+  "active_days": 6,
+  "first_seen": "2025-11-13T13:52:41.358000+00:00",
+  "last_seen": "2026-06-17T20:22:11.211000+00:00",
+  "top_channels": [
+    {
+      "channel": "general",
+      "messages": 8
+    },
+    {
+      "channel": "💼omar-log",
+      "messages": 6
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 1
+    },
+    {
+      "channel": "☀️open-memetics",
+      "messages": 1
+    },
+    {
+      "channel": "🫀paula-log",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 4
+    },
+    {
+      "handle": "Defender",
+      "count": 3
+    },
+    {
+      "handle": "paula",
+      "count": 2
+    },
+    {
+      "handle": "Joshua (aka Workflow)",
+      "count": 2
+    },
+    {
+      "handle": "Benjamin Isaac",
+      "count": 1
+    },
+    {
+      "handle": "lıquıdprısm 🜄",
+      "count": 1
+    },
+    {
+      "handle": "Taijitu",
+      "count": 1
+    },
+    {
+      "handle": "eval laden",
+      "count": 1
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/nassim?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.537833+00:00"
+}
